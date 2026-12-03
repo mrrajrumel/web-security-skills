@@ -28,9 +28,9 @@ Detect the ecosystem from the files present, then run that ecosystem's native au
 | Go | `go.mod` | `govulncheck ./...` |
 | Rust | `Cargo.lock` | `cargo audit` |
 | Java / Maven | `pom.xml` | `mvn org.owasp:dependency-check-maven:check` |
-| Any / mixed | — | `osv-scanner scan --recursive .` (covers most of the above via the OSV database) |
+| Any / mixed | — | `osv-scanner -r .` (v1) or `osv-scanner scan -r .` (v2) — covers most of the above via the OSV database |
 
-If a tool isn't installed, say so and give the one-line install (for example `pip install pip-audit`, `npm i -g osv-scanner`, `cargo install cargo-audit`), or fall back to `osv-scanner`, which reads lockfiles for most ecosystems at once.
+If a tool isn't installed, say so and give the one-line install (for example `pip install pip-audit`, `cargo install cargo-audit`, or the osv-scanner release binary), or fall back to `osv-scanner`, which reads lockfiles for most ecosystems at once. The `osv-scanner` CLI changed between major versions — v1 takes `osv-scanner -r <dir>`, v2 takes `osv-scanner scan -r <dir>`; run `osv-scanner --version` if unsure.
 
 ## Report
 For each vulnerable package, give:

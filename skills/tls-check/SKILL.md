@@ -30,12 +30,23 @@ Check: not expired and not within ~30 days of expiry; issuer is a trusted CA; th
 
 ## 2. Protocols and ciphers
 
+Check whether the deprecated **TLS 1.0 / 1.1** are still accepted (a successful handshake = still enabled = bad):
+
 ```bash
-# are old protocols still accepted? (a successful handshake = still enabled = bad)
-for p in ssl3 tls1 tls1_1; do echo -n "$p: "; echo | openssl s_client -connect your-domain.example:443 -$p 2>/dev/null | grep -q "BEGIN CERTIFICATE" && echo "ENABLED (disable it)" || echo "disabled (good)"; done
+for p in tls1 tls1_1; do
+  echo -n "$p: "
+  echo | openssl s_client -connect your-domain.example:443 -$p 2>/dev/null | grep -q "BEGIN CERTIFICATE" \
+    && echo "ENABLED (disable it)" || echo "disabled (good)"
+done
 ```
 
-For a full graded report, run **testssl.sh** against your own host (`testssl.sh https://your-domain.example`) or use the SSL Labs server test. 
+Note: OpenSSL 3.x is usually built **without** SSLv3/TLS 1.0/1.1, so `-ssl3` and sometimes `-tls1`/`-tls1_1` are rejected locally with "unknown option" — that tells you about your client, not the server. For the full, reliable protocol-and-cipher matrix (including SSLv3), run **testssl.sh** against your own host:
+
+```bash
+testssl.sh https://your-domain.example
+```
+
+or use the Qualys SSL Labs server test in a browser. These are the authoritative check; the `openssl` loop above is just a quick local sanity check.
 
 **Target:** TLS 1.2 and 1.3 only; TLS 1.0/1.1 and SSLv3 disabled; no RC4, 3DES, export or NULL ciphers; forward secrecy (ECDHE) preferred; OCSP stapling on; HSTS set (see the `security-headers` skill).
 

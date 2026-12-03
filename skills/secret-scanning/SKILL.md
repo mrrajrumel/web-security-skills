@@ -21,11 +21,11 @@ Prefer a dedicated scanner — they carry hundreds of tuned detectors and verify
 
 | Tool | Command | Notes |
 |---|---|---|
-| gitleaks | `gitleaks detect --source . --redact` | fast; scans history by default |
+| gitleaks | `gitleaks git . --redact` (history) and `gitleaks dir . --redact` (working tree) | v8.19+ syntax; on older gitleaks use `gitleaks detect --source . --redact` |
 | TruffleHog | `trufflehog git file://. --only-verified` | verifies whether a key is still live |
 | git-secrets | `git secrets --scan-history` | AWS-focused, lightweight |
 
-If none is installed, give the one-line install (`brew install gitleaks`, `pip install trufflehog`) or do a first-pass grep for common patterns and say it is only a rough pass:
+If none is installed, give the one-line install (`brew install gitleaks trufflehog`, or the project's release binary — note the current TruffleHog is the Go v3, not the old `pip install truffleHog` v2, which has a different CLI) or do a first-pass grep for common patterns and say it is only a rough pass:
 
 ```bash
 git grep -nIE '(AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|ghp_[0-9A-Za-z]{36}|sk-[0-9A-Za-z]{20,}|-----BEGIN (RSA|EC|OPENSSH|PGP) PRIVATE KEY-----|xox[baprs]-[0-9A-Za-z-]+)'
