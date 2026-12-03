@@ -1,0 +1,46 @@
+{
+ "collection": "web-security-skills",
+ "repository": "https://github.com/mrrajrumel/web-security-skills",
+ "curator": "Rumel Ahmed",
+ "format": "Agent Skills (SKILL.md), https://agentskills.io",
+ "intended_use": "Defensive only \u2014 code and systems you own or are authorised to test.",
+ "count": 6,
+ "skills": [
+  {
+   "name": "dependency-audit",
+   "path": "skills/dependency-audit",
+   "description": "Scan your project's own dependencies for known vulnerabilities (CVEs) across npm, pip, Composer, Maven, Go, Ruby and Rust, then prioritise the fixes. For a codebase you own.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "secret-scanning",
+   "path": "skills/secret-scanning",
+   "description": "Find hardcoded secrets (API keys, tokens, passwords, private keys) committed in your own repo and its git history, then rotate and prevent them. For a codebase you own.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "secure-code-review",
+   "path": "skills/secure-code-review",
+   "description": "Review your own code changes for high-confidence, exploitable vulnerabilities (injection, auth bypass, XSS, secrets). Use before merging a PR or shipping, on a repo you own.",
+   "source": "anthropics/claude-code-security-review (MIT)"
+  },
+  {
+   "name": "security-headers",
+   "path": "skills/security-headers",
+   "description": "Check and harden the HTTP security headers of a site you own (CSP, HSTS, X-Frame-Options, cookies) and generate the server config to fix gaps. Use to review or harden your own website or web app.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "tls-check",
+   "path": "skills/tls-check",
+   "description": "Check the TLS/SSL configuration of a domain you own \u2014 certificate validity and expiry, protocol versions, weak ciphers \u2014 and give the fixes. Use to review or harden HTTPS on your own site.",
+   "source": "Rumel Ahmed (MIT)"
+  },
+  {
+   "name": "web-app-security-review",
+   "path": "skills/web-app-security-review",
+   "description": "Review your own web app's source against the OWASP Top 10 and produce a prioritised findings-and-fixes report. Use to assess a web application you own, build or maintain.",
+   "source": "Rumel Ahmed (MIT)"
+  }
+ ]
+}

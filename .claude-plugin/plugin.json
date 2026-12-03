@@ -1,0 +1,12 @@
+{
+  "name": "web-security-skills",
+  "displayName": "Web Security Skills",
+  "version": "1.0.0",
+  "description": "6 defensive web-security skills in one install: secure code review, dependency CVE audit, secret scanning, security headers, TLS checks and an OWASP Top 10 review. For code and sites you own. Curated by Rumel Ahmed; the code-review skill is from Anthropic (MIT).",
+  "author": { "name": "Rumel Ahmed", "url": "https://github.com/mrrajrumel" },
+  "homepage": "https://github.com/mrrajrumel/web-security-skills",
+  "repository": "https://github.com/mrrajrumel/web-security-skills",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["security", "appsec", "owasp", "code-review", "vulnerability", "agent-skills"]
+}

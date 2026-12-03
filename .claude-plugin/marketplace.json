@@ -1,0 +1,6 @@
+{
+  "name": "rumel-web-security",
+  "owner": { "name": "Rumel Ahmed", "url": "https://github.com/mrrajrumel" },
+  "description": "Defensive web-security skills for creators and developers, curated by Rumel Ahmed: code review, dependency audits, secret scanning, security headers and TLS checks.",
+  "plugins": [ { "name": "web-security-skills", "source": "./" } ]
+}
