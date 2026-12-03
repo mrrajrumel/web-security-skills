@@ -1,50 +1,63 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Web Security Skills: 6 defensive security skills, curated by Rumel Ahmed" width="100%">
+<img src="assets/banner.png" alt="Web Security Skills — 6 defensive security skills, curated by Rumel Ahmed" width="100%">
 
-### 6 defensive web-security skills, in one install
+# Web Security Skills
+
+**6 defensive web-security skills for AI coding agents, in one install.**
 
 Review your own code · audit dependencies · scan for secrets · harden headers &amp; TLS · OWASP Top 10
 
-[![Skills](https://img.shields.io/badge/skills-6-10E66A?style=for-the-badge&labelColor=0B0F0C)](#-skills) [![Licence](https://img.shields.io/badge/licence-MIT-10E66A?style=for-the-badge&labelColor=0B0F0C)](LICENSE) [![Agent Skills](https://img.shields.io/badge/format-Agent_Skills-10E66A?style=for-the-badge&labelColor=0B0F0C)](https://agentskills.io/specification) [![Stars](https://img.shields.io/github/stars/mrrajrumel/web-security-skills?style=for-the-badge&color=10E66A&labelColor=0B0F0C)](https://github.com/mrrajrumel/web-security-skills/stargazers)
+[![Skills](https://img.shields.io/badge/skills-6-10E66A?style=for-the-badge&labelColor=0B0F0C)](#-the-skills)&nbsp;
+[![Licence](https://img.shields.io/badge/licence-MIT-10E66A?style=for-the-badge&labelColor=0B0F0C)](LICENSE)&nbsp;
+[![Agent Skills](https://img.shields.io/badge/format-Agent_Skills-10E66A?style=for-the-badge&labelColor=0B0F0C)](https://agentskills.io/specification)&nbsp;
+[![Stars](https://img.shields.io/github/stars/mrrajrumel/web-security-skills?style=for-the-badge&color=10E66A&labelColor=0B0F0C)](https://github.com/mrrajrumel/web-security-skills/stargazers)
 
-Works with **Claude** · **ChatGPT &amp; Codex** · **Gemini CLI** · **Antigravity** · **GitHub Copilot** · **Cursor** · **VS Code**
+Works with&nbsp; **Claude** · **ChatGPT &amp; Codex** · **Gemini CLI** · **Antigravity** · **GitHub Copilot** · **Cursor** · **VS Code**
 
-[Quick start](#-quick-start) · [Install](#-install) · [Skills](#-skills) · [Which skill?](#-which-skill-should-i-use) · [Credits](#-credits--licences) · [Connect](#-about-the-author)
+[**Quick start**](#-quick-start)&nbsp; · &nbsp;[**Install**](#-install)&nbsp; · &nbsp;[**The skills**](#-the-skills)&nbsp; · &nbsp;[**Credits**](#-credits--licences)&nbsp; · &nbsp;[**Connect**](#-about-the-author)
 
 </div>
 
 > [!IMPORTANT]
-> **Defensive use only.** These skills are for reviewing and hardening code, applications and infrastructure that **you own, or are explicitly authorised in writing to test**. Testing systems you don't own or have permission to test is illegal in most places. This collection does not include exploitation or attack tooling.
+> **Defensive use only.** These skills review and harden code, applications and infrastructure that **you own, or are explicitly authorised in writing to test**. Testing systems you don't own or have permission to test is illegal in most places. This collection contains no exploitation or attack tooling.
+
+<div align="center">
 
 ## ⚡ Quick start
+
+</div>
 
 ```bash
 npx skills add mrrajrumel/web-security-skills
 ```
 
-Then ask your AI: *"Run a security review of the changes on this branch"* or *"Audit this project's dependencies for known CVEs."* It picks the right skill.
+Then ask your AI — *"Run a security review of the changes on this branch"* or *"Audit this project's dependencies for known CVEs"* — and it picks the right skill.
 
 > [!TIP]
-> **Useful? Give it a ⭐** It helps other developers find it. [Star the repo →](https://github.com/mrrajrumel/web-security-skills/stargazers)
+> **Useful? Give it a ⭐** — it helps other developers find it. [Star the repo →](https://github.com/mrrajrumel/web-security-skills/stargazers)
+
+<div align="center">
 
 ## 📦 Install
 
-All skills use the open **[Agent Skills](https://agentskills.io/specification)** format (a folder with a `SKILL.md`), so the same files work in every tool below. AI assistants: see **[AGENTS.md](AGENTS.md)**.
+</div>
+
+Every skill uses the open **[Agent Skills](https://agentskills.io/specification)** format (a folder with a `SKILL.md`), so the same files work in every tool below. AI assistants: see **[AGENTS.md](AGENTS.md)**.
 
 | Your AI tool | Install with |
-|---|---|
+|:---|:---|
 | **Claude Code** | `npx skills add mrrajrumel/web-security-skills` · plugin (option 3) · `install.sh` |
-| **OpenAI Codex** | `npx skills add … -a codex` · `install.sh --agent codex` |
-| **Gemini CLI** | `npx skills add … -a gemini-cli` · `install.sh --agent gemini` |
-| **Google Antigravity** | `npx skills add … -a antigravity` · `install.sh --agent antigravity` |
-| **GitHub Copilot / VS Code** | `npx skills add … -a github-copilot` · `install.sh --agent copilot` |
-| **Cursor** | `npx skills add … -a cursor` · `install.sh --agent cursor` |
-| **Claude apps · ChatGPT** | upload the skill folders (option 4) |
+| **OpenAI Codex** | `npx skills add … -a codex` |
+| **Gemini CLI** | `npx skills add … -a gemini-cli` |
+| **Google Antigravity** | `npx skills add … -a antigravity` |
+| **GitHub Copilot / VS Code** | `npx skills add … -a github-copilot` |
+| **Cursor** | `npx skills add … -a cursor` |
+| **Claude apps · ChatGPT** | upload the skill folders — option 4 |
 | **Anything else** | `install.sh --agent universal` or `--dest <skills folder>` |
 
 <details open>
-<summary><b>1 · Skills CLI</b> (any coding agent)</summary>
+<summary><b>1 · Skills CLI</b> — any coding agent</summary>
 
 ```bash
 npx skills add mrrajrumel/web-security-skills
@@ -54,7 +67,7 @@ Finds the AI tools you have and asks where to install. Add `-a <tool>` to target
 </details>
 
 <details>
-<summary><b>2 · Install script</b> (no Node needed)</summary>
+<summary><b>2 · Install script</b> — no Node needed</summary>
 
 ```bash
 git clone https://github.com/mrrajrumel/web-security-skills
@@ -76,66 +89,67 @@ bash install.sh --uninstall          # remove
 /plugin install web-security-skills@rumel-web-security
 ```
 
-Or in one step on Claude Code 2.1.275+: `/plugin install web-security-skills --marketplace mrrajrumel/web-security-skills`
+One step on Claude Code 2.1.275+: `/plugin install web-security-skills --marketplace mrrajrumel/web-security-skills`
 </details>
 
 <details>
-<summary><b>4 · Chat apps</b> (Claude apps, ChatGPT)</summary>
+<summary><b>4 · Chat apps</b> — Claude apps, ChatGPT</summary>
 
 Each skill is a folder under [`skills/`](skills/). Zip one folder (the folder itself at the top level, e.g. `secure-code-review/SKILL.md`) and upload it:
 
 - **Claude apps:** turn on code execution in **Settings → Capabilities**, then **Customize → Skills → + → Create skill → Upload a skill**.
 - **ChatGPT:** **Skills → Create → Upload from your computer**.
 
-Every skill's description is ≤200 characters, so they upload without edits. One skill per ZIP.
+Every description is ≤200 characters, so they upload without edits. One skill per ZIP.
 </details>
 
 <details>
 <summary><b>5 · By hand</b></summary>
 
-Copy any folder from `skills/` into your tool's skills folder, e.g. `~/.claude/skills/` (Claude Code) or `.agents/skills/` in a project.
+Copy any folder from `skills/` into your tool's skills folder — e.g. `~/.claude/skills/` (Claude Code) or `.agents/skills/` in a project.
 </details>
 
-## 🗂 Skills
+<div align="center">
 
-| Skill | What it does | Needs |
-|---|---|---|
-| [`secure-code-review`](skills/secure-code-review/) | Reviews the diff on your branch for high-confidence, exploitable vulnerabilities, with an exploit scenario and a fix for each. Tuned to minimise false positives. | git |
-| [`dependency-audit`](skills/dependency-audit/) | Scans your project's dependencies for known CVEs (npm, pip, Composer, Maven, Go, Ruby, Rust) and prioritises the fixes. | the ecosystem's audit tool, or `osv-scanner` |
-| [`secret-scanning`](skills/secret-scanning/) | Finds API keys, tokens and private keys committed in your repo and its history, then walks through rotating and preventing them. | gitleaks / TruffleHog (or a grep fallback) |
-| [`security-headers`](skills/security-headers/) | Checks your site's HTTP security headers (CSP, HSTS, cookies) and generates the server config to fix gaps. | curl |
-| [`tls-check`](skills/tls-check/) | Checks your domain's TLS/SSL: certificate expiry, protocol versions, weak ciphers, and the fixes. | openssl (testssl.sh optional) |
-| [`web-app-security-review`](skills/web-app-security-review/) | Reviews your web app's source against the OWASP Top 10 and produces a prioritised findings-and-fixes report. | — |
+## 🗂 The skills
 
-All six read and reason about **your own** code and config. None of them attack a live system.
+</div>
 
-## 🧭 Which skill should I use?
+| Skill | What it does | Reach for it when | Needs |
+|:---|:---|:---|:---|
+| 🔍 [**`secure-code-review`**](skills/secure-code-review/) | Reviews the diff on your branch for high-confidence, exploitable vulnerabilities — exploit scenario and fix for each, tuned to minimise false positives. | before merging a PR or shipping | `git` |
+| 📦 [**`dependency-audit`**](skills/dependency-audit/) | Scans your dependencies for known CVEs (npm, pip, Composer, Maven, Go, Ruby, Rust) and prioritises the fixes. | checking what you pull in | audit tool / `osv-scanner` |
+| 🔑 [**`secret-scanning`**](skills/secret-scanning/) | Finds API keys, tokens and private keys committed in your repo and its history, then walks through rotating them. | before a repo goes public | gitleaks / TruffleHog |
+| 🛡️ [**`security-headers`**](skills/security-headers/) | Checks your site's HTTP security headers (CSP, HSTS, cookies) and generates the config to fix gaps. | hardening a site you run | `curl` |
+| 🔒 [**`tls-check`**](skills/tls-check/) | Checks your domain's TLS/SSL — certificate expiry, protocol versions, weak ciphers — and gives the fixes. | after setting up HTTPS | `openssl` |
+| 📋 [**`web-app-security-review`**](skills/web-app-security-review/) | Reviews your web app's source against the OWASP Top 10 and produces a prioritised findings-and-fixes report. | a whole-app self-assessment | — |
 
-| You want to… | Use |
-|---|---|
-| Check a branch/PR before merging | `secure-code-review` |
-| Find known vulnerabilities in your dependencies | `dependency-audit` |
-| Find secrets committed to your repo | `secret-scanning` |
-| Harden your site's response headers | `security-headers` |
-| Check your HTTPS/certificate setup | `tls-check` |
-| Do a whole-app OWASP self-assessment | `web-app-security-review` |
+All six read and reason about **your own** code and config. None attack a live system.
 
-A good pre-release routine: `secret-scanning` → `dependency-audit` → `secure-code-review` on the release branch → `security-headers` + `tls-check` on the deployment.
+> **A good pre-release routine:** `secret-scanning` → `dependency-audit` → `secure-code-review` on the release branch → `security-headers` + `tls-check` on the deployment.
+
+<div align="center">
 
 ## 🙏 Credits & licences
+
+</div>
 
 Curated, packaged and documented by **[Rumel Ahmed](https://github.com/mrrajrumel)**.
 
 | Skills | Author | Licence |
-|---|---|---|
+|:---|:---|:---|
 | `secure-code-review` | [Anthropic](https://github.com/anthropics/claude-code-security-review) · adapted into a skill | MIT |
-| `dependency-audit`, `secret-scanning`, `security-headers`, `tls-check`, `web-app-security-review` | [Rumel Ahmed](https://github.com/mrrajrumel) · written for this collection | MIT |
+| `dependency-audit` · `secret-scanning` · `security-headers` · `tls-check` · `web-app-security-review` | [Rumel Ahmed](https://github.com/mrrajrumel) · written for this collection | MIT |
 
 Each skill carries its own `LICENSE`; third-party text is in [`LICENSES/`](LICENSES/), and changes are recorded in [`NOTICE.md`](NOTICE.md). The collection's own files are [MIT](LICENSE).
 
+<div align="center">
+
 ## 👋 About the author
 
-**Rumel Ahmed**, curator of this collection. Questions, bugs or a skill to suggest? [Open an issue](https://github.com/mrrajrumel/web-security-skills/issues) or reach out.
+</div>
+
+**Rumel Ahmed** — curator of this collection. Questions, bugs or a skill to suggest? [Open an issue](https://github.com/mrrajrumel/web-security-skills/issues) or reach out.
 
 ### <img src="https://img.shields.io/badge/-Connect-0f172a?style=flat&logo=letsencrypt&logoColor=10B981" alt="Connect" /> Connect With Me
 
@@ -163,8 +177,5 @@ Each skill carries its own `LICENSE`; third-party text is in [`LICENSES/`](LICEN
 ---
 
 <div align="center">
-
-If these skills help you ship safer code, please <a href="https://github.com/mrrajrumel/web-security-skills/stargazers"><b>⭐ star the repo</b></a>.<br>
 <sub>Made with care by Rumel Ahmed · collection MIT · <code>secure-code-review</code> © Anthropic (MIT) · defensive use only</sub>
-
 </div>
